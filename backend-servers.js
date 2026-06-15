@@ -32,3 +32,4 @@ SERVERS.forEach(({ port, name }) => {
 
 console.log('\n🚀 All backend servers are running!');
 console.log('Press Ctrl+C to stop all servers\n');
+consolde.log('The end')
